@@ -2,7 +2,6 @@
 
 A high-performance, futuristic, cyber-glassmorphism developer portfolio engineered with **React 19**, **Vite**, and **Tailwind CSS**.
 
-![Preview](public/profile.png)
 
 ## ✨ Highlights & Features
 
